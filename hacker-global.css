@@ -1,0 +1,94 @@
+/* LYCEUM 67 // GLOBAL HACKER NEON OVERRIDE */
+:root{color-scheme:dark;--ink:#e8f4ff!important;--muted:#91a4b8!important;--green:#070b12!important;--green2:#00e5ff!important;--lime:#b7ff3c!important;--cream:#05080e!important;--paper:#0b111b!important;--line:#203044!important;--orange:#ff3df2!important;--shadow:0 0 28px #00e5ff12!important}
+html,body{background:#05080e!important;color:#e8f4ff!important}
+body{background-image:radial-gradient(ellipse at 15% 0%,#101c31 0,transparent 42%),radial-gradient(ellipse at 90% 30%,#10102b 0,transparent 38%)!important}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.18;background-image:linear-gradient(#00e5ff12 1px,transparent 1px),linear-gradient(90deg,#00e5ff12 1px,transparent 1px);background-size:38px 38px}
+/* Header + every navigation variant */
+.site-header,.masthead,.bar,.nav,.nav-inner,.brand-group{background:#070b12!important;color:#e8f4ff!important}
+.top,.topbar{background:#03060b!important;color:#a9bfd4!important;border-bottom:1px solid #1d3045!important}
+.nav-band,.main-nav,.links,.links.open{background:#080e18!important;color:#dcecff!important;border-color:#20374d!important}
+.main-nav a,.links a,.nav a,.back{color:#c5d9eb!important;background:transparent!important;transition:.2s ease}
+.main-nav a:hover,.main-nav a.active,.links a:hover,.links a.active{color:#00e5ff!important;background:#00e5ff12!important;text-shadow:0 0 12px #00e5ff88!important}
+.main-nav a.active:after,.links a:after{background:linear-gradient(90deg,#00e5ff,#ff3df2)!important;box-shadow:0 0 12px #00e5ff!important}
+.nav-menu-button,.menu{color:#00e5ff!important;background:#0b1522!important;border:1px solid #00e5ff55!important;border-radius:6px!important}
+.nav-cta,.btn,.hero-actions .btn:not(.ghost){background:#00e5ff!important;color:#02070d!important;border:1px solid #00e5ff!important;box-shadow:0 0 18px #00e5ff55!important}
+.btn:hover,.nav-cta:hover{background:#b7ff3c!important;border-color:#b7ff3c!important;color:#05080e!important;box-shadow:0 0 24px #b7ff3c66!important}
+.btn.ghost,.hero-actions .btn.ghost{background:#0a1420!important;color:#ff62f5!important;border:1px solid #ff3df2!important;box-shadow:0 0 15px #ff3df233!important}
+.seal{background:#0b1724!important;color:#b7ff3c!important;border:1px solid #b7ff3c!important;box-shadow:0 0 18px #b7ff3c33!important}
+.brand,.brand small,.site-brand strong,.site-brand small{color:#e8f4ff!important}
+.language-tabs button,.lang-switch select,.lang-current{background:#0b1420!important;color:#a9bfd4!important;border:1px solid #253b51!important}
+.language-tabs button.active,.language-tabs button:hover{background:#00e5ff18!important;color:#00e5ff!important;border-color:#00e5ff!important;box-shadow:0 0 12px #00e5ff22!important}
+.lang-options{background:#0b1420!important;border:1px solid #00e5ff55!important}.lang-options button{color:#e8f4ff!important}.lang-options button:hover{background:#00e5ff18!important;color:#00e5ff!important}
+/* Surfaces, cards, sections */
+section,.section,.page-section,.features-section{color:#e8f4ff!important}
+.section h2,.section-head h2,.page-section h2,.subpage-hero h1,.hero h1,.career-card h3,.campus-card h3,.panel h2,.award h2{color:#edf7ff!important}
+.kicker,.eyebrow,.tag,.subpage-kicker,.news-tag{color:#b7ff3c!important;text-shadow:0 0 12px #b7ff3c55!important}
+.section-head p,.story p,.story strong,.subpage-lead,.breadcrumbs,.campus-card p,.career-card p,.panel p,.panel ul,.fine,.step span,.docs ul{color:#9bb0c4!important}
+.stats,.career,.page-section.career{background:#070e18!important;color:#e8f4ff!important;border-top:1px solid #17364b!important;border-bottom:1px solid #17364b!important}
+.stat strong,.award-year,.contact-box b,.contact-box strong{color:#00e5ff!important;text-shadow:0 0 12px #00e5ff44!important}
+.career-card,.campus-card,.panel,.step,.docs,.news-grid article,.award-row,.contact-box,.faq-list details{background:linear-gradient(145deg,#0d1724,#080e17)!important;color:#e8f4ff!important;border:1px solid #20394f!important;box-shadow:0 8px 28px #0008!important}
+.career-card:hover,.campus-card:hover,.panel:hover{border-color:#00e5ff!important;box-shadow:0 0 22px #00e5ff24!important}
+.icon,.step i,.career-card .icon,.welcome-cards article>span{background:#101c2b!important;color:#b7ff3c!important;border:1px solid #b7ff3c!important;box-shadow:0 0 14px #b7ff3c22!important}
+.career-card:after{color:#ff3df2!important;text-shadow:0 0 12px #ff3df2!important}
+.photo-frame,.campus-card img{border-color:#20394f!important}
+.award{background:#0a1420!important;border:1px solid #20394f!important;border-left:3px solid #ff3df2!important;color:#e8f4ff!important}
+.note{background:#101725!important;color:#c8d9e8!important;border-left:3px solid #ff3df2!important}
+.timeline{border-color:#24445d!important}.time-item:before{background:#00e5ff!important;border-color:#b7ff3c!important}
+/* Hero, banners, footer and contact */
+.hero,.subpage-hero{background:#080f1b!important;color:#f2f8ff!important;border:1px solid #1b3c55!important;box-shadow:0 0 36px #00e5ff12!important}
+.hero:before{filter:saturate(.55) brightness(.55)!important}
+.hero:after{border-color:#00e5ff55!important;box-shadow:0 0 26px #00e5ff22!important}
+.hero p,.hero-note{color:#c2d5e6!important}
+.contact,.page-section.contact{background:#03070d!important;color:#e8f4ff!important;border-top:1px solid #00e5ff44!important}
+.contact p,.contact-box p{color:#a9bfd4!important}
+.contact-box{border-color:#00e5ff55!important}
+.mapbox{background:#0a1420!important;border:1px solid #00e5ff55!important}
+.footer{background:#020509!important;color:#829bb2!important;border-top:1px solid #1b344a!important}
+/* Forms, controls, links and mobile menu */
+input,select,textarea,summary{background:#0a1420!important;color:#e8f4ff!important;border:1px solid #29435a!important}
+a{color:#00d9ff}a:hover{color:#b7ff3c}
+:focus-visible{outline:2px solid #ff3df2!important;outline-offset:3px!important}
+.skip-link{background:#00e5ff!important;color:#02070d!important}
+@media(max-width:760px){.main-nav,.main-nav.open{background:#080e18!important;border-top:1px solid #00e5ff55!important}.main-nav a{background:transparent!important}.links,.links.open{background:#080e18!important;border:1px solid #00e5ff55!important}.masthead{background:#070b12!important}}
+
+/* Features section: transparent shell and neon interactive cards */
+.features-section,
+section.features-section,
+.page-section.features-section {
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+.features-section .welcome-cards article {
+  background-color: transparent !important;
+  background-image: linear-gradient(135deg, #183b70, #00e5ff) !important;
+  background-size: 0% 100% !important;
+  background-position: left center !important;
+  background-repeat: no-repeat !important;
+  border: 1px solid rgba(0, 229, 255, .42) !important;
+  border-radius: 16px;
+  box-shadow: 0 0 0 rgba(0, 229, 255, 0);
+  transition: background-size .42s ease, border-color .28s ease, box-shadow .28s ease, transform .28s ease;
+}
+
+.features-section .welcome-cards article:hover {
+  background-color: transparent !important;
+  background-size: 100% 100% !important;
+  border-color: rgba(0, 229, 255, .95) !important;
+  box-shadow: 0 0 22px rgba(0, 229, 255, .22);
+  transform: translateY(-4px);
+}
+
+.features-section .welcome-cards article,
+.features-section .welcome-cards article h3,
+.features-section .welcome-cards article p,
+.features-section .welcome-cards article span {
+  color: #e8f4ff !important;
+}
+
+.features-section .welcome-cards article:hover h3,
+.features-section .welcome-cards article:hover p,
+.features-section .welcome-cards article:hover span {
+  color: #ffffff !important;
+}
