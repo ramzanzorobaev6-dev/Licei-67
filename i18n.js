@@ -62,7 +62,6 @@
     'Автослесарь жана техникалык тейлөө — №67 лицей':['Автослесарь и техобслуживание — лицей №67','Automotive Service — Lyceum No. 67'],
     'Электр жана газ менен ширетүүчү — №67 лицей':['Электрогазосварщик — лицей №67','Welder — Lyceum No. 67'],
     'Тигүүчү жана уз — №67 лицей':['Швея и мастер-ремесленник — лицей №67','Tailor and Craftsperson — Lyceum No. 67'],
-    'IT адиси — №67 лицей':['IT-специалист — лицей №67','IT Specialist — Lyceum No. 67']
   };
   function norm(v){return v.replace(/\s+/g,' ').trim()}
   function setLang(lang){
